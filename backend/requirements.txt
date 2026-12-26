@@ -1,0 +1,8 @@
+
+fastapi
+uvicorn[standard]
+SQLAlchemy
+PyJWT
+python-dotenv
+pydantic
+mcp>=1.0,<2
